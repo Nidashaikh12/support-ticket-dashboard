@@ -1,0 +1,235 @@
+{
+  "kpis": {
+    "total_tickets": 3000,
+    "resolved_tickets": 2883,
+    "open_tickets": 117,
+    "avg_resolution_hours": 17.0,
+    "median_resolution_hours": 9.1,
+    "sla_compliance_pct": 91.1,
+    "avg_csat": 4.22
+  },
+  "by_category": [
+    {
+      "category": "Bug Report",
+      "ticket_count": 559,
+      "avg_resolution_hours": 22.2,
+      "breach_rate_pct": 7.0
+    },
+    {
+      "category": "Login Issue",
+      "ticket_count": 552,
+      "avg_resolution_hours": 3.7,
+      "breach_rate_pct": 5.8
+    },
+    {
+      "category": "Billing Question",
+      "ticket_count": 409,
+      "avg_resolution_hours": 7.8,
+      "breach_rate_pct": 2.7
+    },
+    {
+      "category": "Account Access",
+      "ticket_count": 408,
+      "avg_resolution_hours": 5.1,
+      "breach_rate_pct": 16.7
+    },
+    {
+      "category": "Feature Request",
+      "ticket_count": 279,
+      "avg_resolution_hours": 50.6,
+      "breach_rate_pct": 10.8
+    },
+    {
+      "category": "Integration Failure",
+      "ticket_count": 235,
+      "avg_resolution_hours": 28.0,
+      "breach_rate_pct": 12.8
+    },
+    {
+      "category": "Performance / Slow Load",
+      "ticket_count": 233,
+      "avg_resolution_hours": 25.3,
+      "breach_rate_pct": 10.3
+    },
+    {
+      "category": "Data Export Error",
+      "ticket_count": 208,
+      "avg_resolution_hours": 12.7,
+      "breach_rate_pct": 11.1
+    }
+  ],
+  "by_agent": [
+    {
+      "agent": "C. Menon",
+      "tickets_handled": 344,
+      "avg_resolution_hours": 16.64,
+      "sla_compliance_pct": 93.31,
+      "avg_csat": 4.22
+    },
+    {
+      "agent": "E. Shah",
+      "tickets_handled": 357,
+      "avg_resolution_hours": 15.37,
+      "sla_compliance_pct": 93.28,
+      "avg_csat": 4.27
+    },
+    {
+      "agent": "H. Verma",
+      "tickets_handled": 379,
+      "avg_resolution_hours": 17.84,
+      "sla_compliance_pct": 91.56,
+      "avg_csat": 4.22
+    },
+    {
+      "agent": "A. Rao",
+      "tickets_handled": 352,
+      "avg_resolution_hours": 16.85,
+      "sla_compliance_pct": 91.48,
+      "avg_csat": 4.18
+    },
+    {
+      "agent": "D. Iyer",
+      "tickets_handled": 363,
+      "avg_resolution_hours": 17.17,
+      "sla_compliance_pct": 91.46,
+      "avg_csat": 4.21
+    },
+    {
+      "agent": "G. Nair",
+      "tickets_handled": 345,
+      "avg_resolution_hours": 16.13,
+      "sla_compliance_pct": 91.01,
+      "avg_csat": 4.27
+    },
+    {
+      "agent": "B. Fernandes",
+      "tickets_handled": 369,
+      "avg_resolution_hours": 17.54,
+      "sla_compliance_pct": 88.89,
+      "avg_csat": 4.22
+    },
+    {
+      "agent": "F. Kulkarni",
+      "tickets_handled": 374,
+      "avg_resolution_hours": 18.1,
+      "sla_compliance_pct": 87.97,
+      "avg_csat": 4.21
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2025-01",
+      "tickets_created": 37
+    },
+    {
+      "month": "2025-02",
+      "tickets_created": 84
+    },
+    {
+      "month": "2025-03",
+      "tickets_created": 158
+    },
+    {
+      "month": "2025-04",
+      "tickets_created": 207
+    },
+    {
+      "month": "2025-05",
+      "tickets_created": 304
+    },
+    {
+      "month": "2025-06",
+      "tickets_created": 359
+    },
+    {
+      "month": "2025-07",
+      "tickets_created": 410
+    },
+    {
+      "month": "2025-08",
+      "tickets_created": 496
+    },
+    {
+      "month": "2025-09",
+      "tickets_created": 378
+    },
+    {
+      "month": "2025-10",
+      "tickets_created": 317
+    },
+    {
+      "month": "2025-11",
+      "tickets_created": 187
+    },
+    {
+      "month": "2025-12",
+      "tickets_created": 63
+    }
+  ],
+  "by_priority": [
+    {
+      "priority": "Critical",
+      "ticket_count": 227,
+      "avg_resolution_hours": 7.1,
+      "breach_rate_pct": 0.4
+    },
+    {
+      "priority": "High",
+      "ticket_count": 547,
+      "avg_resolution_hours": 11.4,
+      "breach_rate_pct": 1.6
+    },
+    {
+      "priority": "Medium",
+      "ticket_count": 1223,
+      "avg_resolution_hours": 17.2,
+      "breach_rate_pct": 7.8
+    },
+    {
+      "priority": "Low",
+      "ticket_count": 886,
+      "avg_resolution_hours": 22.7,
+      "breach_rate_pct": 17.0
+    }
+  ],
+  "by_channel": [
+    {
+      "channel": "Chat",
+      "ticket_count": 989,
+      "avg_resolution_hours": 16.86,
+      "avg_csat": 4.23
+    },
+    {
+      "channel": "Email",
+      "ticket_count": 1349,
+      "avg_resolution_hours": 16.97,
+      "avg_csat": 4.22
+    },
+    {
+      "channel": "Phone",
+      "ticket_count": 545,
+      "avg_resolution_hours": 17.19,
+      "avg_csat": 4.21
+    }
+  ],
+  "top_breach_categories": [
+    {
+      "category": "Account Access",
+      "breaches": 68.0,
+      "total": 408,
+      "breach_rate_pct": 16.7
+    },
+    {
+      "category": "Bug Report",
+      "breaches": 39.0,
+      "total": 559,
+      "breach_rate_pct": 7.0
+    },
+    {
+      "category": "Login Issue",
+      "breaches": 32.0,
+      "total": 552,
+      "breach_rate_pct": 5.8
+    }
+  ]
+}
